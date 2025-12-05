@@ -1,0 +1,10 @@
+C:\Users\Administrator\source\repos\Lab02\Lab02- 03\bin\Debug\Lab02- 03.exe.config
+C:\Users\Administrator\source\repos\Lab02\Lab02- 03\bin\Debug\Lab02- 03.exe
+C:\Users\Administrator\source\repos\Lab02\Lab02- 03\bin\Debug\Lab02- 03.pdb
+C:\Users\Administrator\source\repos\Lab02\Lab02- 03\obj\Debug\Lab02- 03.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\Lab02\Lab02- 03\obj\Debug\Lab02_03.frmTicket.resources
+C:\Users\Administrator\source\repos\Lab02\Lab02- 03\obj\Debug\Lab02__03.Properties.Resources.resources
+C:\Users\Administrator\source\repos\Lab02\Lab02- 03\obj\Debug\Lab02- 03.csproj.GenerateResource.cache
+C:\Users\Administrator\source\repos\Lab02\Lab02- 03\obj\Debug\Lab02- 03.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\Lab02\Lab02- 03\obj\Debug\Lab02- 03.exe
+C:\Users\Administrator\source\repos\Lab02\Lab02- 03\obj\Debug\Lab02- 03.pdb
